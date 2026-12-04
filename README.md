@@ -365,10 +365,7 @@ JavaScript ko HTML document ke saath connect karne ke liye `<script>` tag use ho
 </head>
 <body>
 
-    <h1>Learning JavaScript</h1>
-
     <script src="script.js"></script>
-
 </body>
 </html>
 ```
@@ -381,13 +378,7 @@ console.log("JavaScript Connected Successfully!");
 
 **Output:**
 
-```text
-JavaScript Connected Successfully!
-```
-
-**Output Screenshot:**
-
-[Add your browser console output screenshot here.]
+<img src="assets/output_images/2.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 250 px -->
 
@@ -419,9 +410,7 @@ Jab JavaScript code directly HTML file ke andar `<script>` tag mein likha jaata 
 
 **Output:**
 
-```text
-Hello from Internal JavaScript!
-```
+<img src="assets/output_images/3.png" width="600" height="250">
 
 <a id="external-javascript"></a>
 
@@ -452,6 +441,10 @@ Jab JavaScript code separate `.js` file mein likha jaata hai aur HTML se connect
 ```javascript
 console.log("External JavaScript Connected!");
 ```
+
+**Output:**
+
+<img src="assets/output_images/4.png" width="600" height="250">
 
 **Advantages:**
 
@@ -512,13 +505,7 @@ console.log("Hello JavaScript");
 
 **Output:**
 
-```text
-Hello JavaScript
-```
-
-**Output Screenshot:**
-
-[Add your browser developer console screenshot here.]
+<img src="assets/output_images/5.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 250 px -->
 
@@ -550,9 +537,7 @@ Explanation:
 
 **Output:**
 
-```text
-Sumit
-```
+<img src="assets/output_images/6.png" width="600" height="250">
 
 <a id="statements"></a>
 
@@ -576,10 +561,7 @@ Yahan har line ek JavaScript statement hai.
 
 **Output:**
 
-```text
-19
-Delhi
-```
+<img src="assets/output_images/7.png" width="600" height="250">
 
 <a id="semicolons"></a>
 
@@ -639,10 +621,7 @@ console.log(Name);
 
 **Output:**
 
-```text
-Sumit
-Rahul
-```
+<img src="assets/output_images/8.png" width="600" height="250">
 
 `name` aur `Name` do different variables hain.
 
@@ -679,10 +658,7 @@ console.log("Learning JavaScript");
 
 **Output:**
 
-```text
-Hello World
-Learning JavaScript
-```
+<img src="assets/output_images/9.png" width="600" height="250">
 
 <a id="strict-mode"></a>
 
@@ -710,9 +686,7 @@ age = 19;
 
 **Output:**
 
-```text
-ReferenceError
-```
+<img src="assets/output_images/10.png" width="600" height="250">
 
 **Important:** Strict Mode ko function ke andar bhi activate kiya ja sakta hai.
 
@@ -742,10 +716,7 @@ console.log(age);
 
 **Output:**
 
-```text
-Sumit
-19
-```
+<img src="assets/output_images/11.png" width="600" height="250">
 
 <a id="var-keyword"></a>
 
@@ -767,9 +738,7 @@ console.log(name);
 
 **Output:**
 
-```text
-Aman
-```
+<img src="assets/output_images/12.png" width="600" height="250">
 
 `var` function-scoped hota hai aur block scope follow nahi karta.
 
@@ -789,9 +758,7 @@ console.log(age);
 
 **Output:**
 
-```text
-20
-```
+<img src="assets/output_images/13.png" width="600" height="250">
 
 <a id="const-keyword"></a>
 
@@ -809,9 +776,7 @@ console.log(country);
 
 **Output:**
 
-```text
-India
-```
+<img src="assets/output_images/14.png" width="600" height="250">
 
 Reassignment karne par error aayega.
 
@@ -823,9 +788,7 @@ age = 20;
 
 **Output:**
 
-```text
-TypeError
-```
+<img src="assets/output_images/15.png" width="600" height="250">
 
 <a id="variable-naming-rules"></a>
 
@@ -893,9 +856,7 @@ console.log(age);
 
 **Output:**
 
-```text
-19
-```
+<img src="assets/output_images/16.png" widht="600" height="250">
 
 <a id="reassignment"></a>
 
@@ -913,9 +874,7 @@ console.log(price);
 
 **Output:**
 
-```text
-800
-```
+<img src="assets/output_images/17.png" width="600" height="250">
 
 <a id="scope-of-variables"></a>
 
@@ -943,9 +902,7 @@ showName();
 
 **Output:**
 
-```text
-Sumit
-```
+<img src="assets/output_images/18.png" width="600" height="250">
 
 **Function Scope:**
 
@@ -961,9 +918,7 @@ showAge();
 
 **Output:**
 
-```text
-19
-```
+<img src="assets/output_images/19.png" width="600" height="250">
 
 **Block Scope:**
 
@@ -977,9 +932,7 @@ showAge();
 
 **Output:**
 
-```text
-Delhi
-```
+<img src="assets/output_images/20.png" width="600" height="250">
 
 <a id="difference-between-var-let-and-const"></a>
 
