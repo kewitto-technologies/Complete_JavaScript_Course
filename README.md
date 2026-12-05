@@ -1007,11 +1007,7 @@ console.log(message);
 
 **Output:**
 
-```text
-Sumit
-Delhi
-Hello World
-```
+<img src="assets/output_images/21.png" width="600" height="250">
 
 <a id="number"></a>
 
@@ -1031,10 +1027,7 @@ console.log(price);
 
 **Output:**
 
-```text
-19
-499.99
-```
+<img src="assets/output_images/22.png" width="600" height="250">
 
 <a id="boolean"></a>
 
@@ -1057,10 +1050,7 @@ console.log(isLoggedIn);
 
 **Output:**
 
-```text
-true
-false
-```
+<img src="assets/output_images/23.png" widht="600" height="250">
 
 <a id="undefined"></a>
 
@@ -1076,9 +1066,7 @@ console.log(age);
 
 **Output:**
 
-```text
-undefined
-```
+<img src="assets/output_images/24.png" width="600" height="250">
 
 <a id="null"></a>
 
@@ -1094,9 +1082,7 @@ console.log(selectedUser);
 
 **Output:**
 
-```text
-null
-```
+<img src="assets/output_images/25.png" width="600" height="250">
 
 **Important:** `typeof null` ka result `"object"` aata hai. Yeh JavaScript ka historical behaviour hai.
 
@@ -1116,9 +1102,7 @@ console.log(bigNumber);
 
 **Output:**
 
-```text
-12345678901234567890n
-```
+<img src="assets/output_images/26.png" width="600" height="250">
 
 <a id="symbol"></a>
 
@@ -1136,9 +1120,7 @@ console.log(id1 === id2);
 
 **Output:**
 
-```text
-false
-```
+<img src="assets/output_images/27.png" width="600" height="250">
 
 <a id="non-primitive-data-types"></a>
 
@@ -1170,11 +1152,7 @@ console.log(skills);
 
 **Output:**
 
-```text
-{ name: "Sumit", age: 19 }
-
-["HTML", "CSS", "JavaScript"]
-```
+<img src="assets/output_images/28.png" width="600" height="250">
 
 <a id="typeof-operator"></a>
 
@@ -1200,11 +1178,7 @@ console.log(typeof isStudent);
 
 **Output:**
 
-```text
-string
-number
-boolean
-```
+<img src="assets/output_images/29.png" widht="600" height="250">
 
 <a id="dynamic-typing"></a>
 
@@ -1230,11 +1204,7 @@ console.log(typeof value);
 
 **Output:**
 
-```text
-number
-string
-boolean
-```
+<img src="assets/output_images/30.png" width="600" height="250">
 
 ---
 
