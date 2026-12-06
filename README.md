@@ -237,12 +237,6 @@ console.log("Hello World!");
 
 **Output:**
 
-```text
-Hello World!
-```
-
-**Output:**
-
 <img src="assets/output_images/1.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 250 px -->
@@ -1228,9 +1222,7 @@ console.log(a + b);
 
 **Output:**
 
-```text
-15
-```
+<img src="assets/output_images/31.png">
 
 <a id="arithmetic-operators"></a>
 
@@ -1269,18 +1261,8 @@ console.log(a ** b);
 
 **Output:**
 
-```text
-13
-7
-30
-3.3333333333333335
-1
-1000
-```
+<img src="assets/output_images/32.png" width="600" height="250">
 
-**Output Screenshot:**
-
-[Add your browser console output screenshot here.]
 
 <!-- Add your output screenshot here. Recommended size: 600 × 250 px -->
 
@@ -1312,9 +1294,7 @@ console.log(price);
 
 **Output:**
 
-```text
-150
-```
+<img src="assets/output_images/33.png" width="600" height="250">
 
 <a id="comparison-operators"></a>
 
@@ -1347,12 +1327,7 @@ console.log(5 === "5");
 
 **Output:**
 
-```text
-true
-false
-true
-false
-```
+<img src="assets/output_images/34.png" width="600" height="250">
 
 **Important:**
 
@@ -1384,9 +1359,7 @@ console.log(age >= 18 && hasID);
 
 **Output:**
 
-```text
-true
-```
+<img src="assets/output_images/35.png" width="600" height="250">
 
 **OR Example:**
 
@@ -1400,9 +1373,7 @@ console.log(isStudent || hasDiscount);
 
 **Output:**
 
-```text
-true
-```
+<img src="assets/output_images/36.png" widht="600" height="250">
 
 **NOT Example:**
 
@@ -1414,9 +1385,7 @@ console.log(!isLoggedIn);
 
 **Output:**
 
-```text
-false
-```
+<img src="assets/output_images/37.png" width="600" height="250">
 
 <a id="increment-and-decrement"></a>
 
@@ -1443,9 +1412,7 @@ console.log(count);
 
 **Output:**
 
-```text
-6
-```
+<img src="assets/output_images/38.png" width="600" height="250">
 
 **Decrement Example:**
 
@@ -1459,9 +1426,7 @@ console.log(count);
 
 **Output:**
 
-```text
-4
-```
+<img src="assets/output_images/39.png" width="600" height="250">
 
 **Pre-Increment and Post-Increment:**
 
@@ -1503,9 +1468,7 @@ console.log(fullName);
 
 **Output:**
 
-```text
-Sumit Kumar
-```
+<img src="assets/output_images/40.png" width="600" height="250">
 
 <a id="ternary-operator"></a>
 
@@ -1531,9 +1494,7 @@ console.log(result);
 
 **Output:**
 
-```text
-Eligible
-```
+<img src="assets/output_images/41.png" width="600" height="250">
 
 <a id="nullish-coalescing-operator"></a>
 
@@ -1553,9 +1514,7 @@ console.log(result);
 
 **Output:**
 
-```text
-Guest
-```
+<img src="assets/output_images/42.png" widht="600" height="250">
 
 <a id="optional-chaining-operator"></a>
 
@@ -1582,10 +1541,7 @@ console.log(user.contact?.phone);
 
 **Output:**
 
-```text
-Delhi
-undefined
-```
+<img src="assets/output_images/43.png" width="600" height="250">
 
 <a id="operator-precedence"></a>
 
@@ -1603,9 +1559,7 @@ console.log(result);
 
 **Output:**
 
-```text
-20
-```
+<img src="assets/output_images/44.png" width="600" height="250">
 
 Multiplication pehle execute hota hai, phir addition.
 
@@ -1619,9 +1573,7 @@ console.log(result);
 
 **Output:**
 
-```text
-30
-```
+<img src="assets/output_images/45.png" width="600" height="250">
 
 ---
 
